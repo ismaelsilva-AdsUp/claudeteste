@@ -1,0 +1,58 @@
+#Observação: É preciso remover o ponto e vírgula (;) da lista de caracteres delimitadores ou separadores do publisher de arquivos.
+#Código,Id Parental,Código,Nome,Tamanhos,Descrição,Posições,Janela de segmentação,Rótulos,Bloco de anúncios especial
+,22001280237,as_creditario_mob_top,as_creditario_mob_top,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_top_rec,as_creditario_mob_top_rec,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_content,as_creditario_mob_content,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_anchor,as_creditario_mob_anchor,Fluid; 1x1; 300x50; 300x100; 320x50; 320x100,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_interstitial,as_creditario_mob_interstitial,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_offerwall,as_creditario_mob_offerwall,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_rewarded,as_creditario_mob_rewarded,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_top_rec,as_creditario_desk_top_rec,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_top,as_creditario_desk_top,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_content,as_creditario_desk_content,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_anchor,as_creditario_desk_anchor,Fluid; 1x1; 300x50; 300x100; 320x50; 320x100,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_interstitial,as_creditario_desk_interstitial,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_offerwall,as_creditario_desk_offerwall,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_rewarded,as_creditario_desk_rewarded,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_top_google,as_creditario_mob_top_google,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_top_rec_google,as_creditario_mob_top_rec_google,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_content_google,as_creditario_mob_content_google,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_anchor_google,as_creditario_mob_anchor_google,Fluid; 1x1; 300x50; 300x100; 320x50; 320x100,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_interstitial_google,as_creditario_mob_interstitial_google,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_offerwall_google,as_creditario_mob_offerwall_google,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_rewarded_google,as_creditario_mob_rewarded_google,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_top_rec_google,as_creditario_desk_top_rec_google,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_top_google,as_creditario_desk_top_google,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_content_google,as_creditario_desk_content_google,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_anchor_google,as_creditario_desk_anchor_google,Fluid; 1x1; 300x50; 300x100; 320x50; 320x100,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_interstitial_google,as_creditario_desk_interstitial_google,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_offerwall_google,as_creditario_desk_offerwall_google,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_rewarded_google,as_creditario_desk_rewarded_google,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_top_meta,as_creditario_mob_top_meta,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_top_rec_meta,as_creditario_mob_top_rec_meta,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_content_meta,as_creditario_mob_content_meta,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_anchor_meta,as_creditario_mob_anchor_meta,Fluid; 1x1; 300x50; 300x100; 320x50; 320x100,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_interstitial_meta,as_creditario_mob_interstitial_meta,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_offerwall_meta,as_creditario_mob_offerwall_meta,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_rewarded_meta,as_creditario_mob_rewarded_meta,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_top_rec_meta,as_creditario_desk_top_rec_meta,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_top_meta,as_creditario_desk_top_meta,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_content_meta,as_creditario_desk_content_meta,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_anchor_meta,as_creditario_desk_anchor_meta,Fluid; 1x1; 300x50; 300x100; 320x50; 320x100,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_interstitial_meta,as_creditario_desk_interstitial_meta,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_offerwall_meta,as_creditario_desk_offerwall_meta,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_rewarded_meta,as_creditario_desk_rewarded_meta,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_top_adsup_br1_rcs,as_creditario_mob_top_adsup_br1_rcs,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_top_rec_adsup_br1_rcs,as_creditario_mob_top_rec_adsup_br1_rcs,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_content_adsup_br1_rcs,as_creditario_mob_content_adsup_br1_rcs,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_anchor_adsup_br1_rcs,as_creditario_mob_anchor_adsup_br1_rcs,Fluid; 1x1; 300x50; 300x100; 320x50; 320x100,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_interstitial_adsup_br1_rcs,as_creditario_mob_interstitial_adsup_br1_rcs,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_offerwall_adsup_br1_rcs,as_creditario_mob_offerwall_adsup_br1_rcs,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_mob_rewarded_adsup_br1_rcs,as_creditario_mob_rewarded_adsup_br1_rcs,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_mob; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_top_rec_adsup_br1_rcs,as_creditario_desk_top_rec_adsup_br1_rcs,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_top_adsup_br1_rcs,as_creditario_desk_top_adsup_br1_rcs,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_content_adsup_br1_rcs,as_creditario_desk_content_adsup_br1_rcs,Fluid; 1x1; 250x250; 300x250; 336x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_anchor_adsup_br1_rcs,as_creditario_desk_anchor_adsup_br1_rcs,Fluid; 1x1; 300x50; 300x100; 320x50; 320x100,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_interstitial_adsup_br1_rcs,as_creditario_desk_interstitial_adsup_br1_rcs,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_offerwall_adsup_br1_rcs,as_creditario_desk_offerwall_adsup_br1_rcs,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
+,22001280237,as_creditario_desk_rewarded_adsup_br1_rcs,as_creditario_desk_rewarded_adsup_br1_rcs,Fluid; 1x1; 300x250; 336x280,,pc_as_creditario_desk; pc_as_creditario_all,,,não
