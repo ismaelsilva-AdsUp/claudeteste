@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly BR1 Guia 03/12-09/12</title>
+<meta name="claude:search" content="Relatório semanal de monetização de um site de crédito, com tabela de RPMS, EPC e RPA por origem de tráfego contra a meta e farol colorido. Traz causas, planos da semana, status dos planos anteriores e pedidos ao time, com botão para copiar o relatório. Também chamado de weekly ou report semanal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Layout: conferência no topo, relatório copiável no meio, notas de método no rodapé. */
+:root{
+  --paper:#F4F6F8; --card:#FFFFFF; --ink:#16202B; --muted:#5C6B7A;
+  --rule:#D6DEE6; --accent:#1F4E79; --soft:#EDF1F5; --btn-ink:#FFFFFF; --alert:#A3341F; --good:#1B6E48;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0E141A; --card:#161F28; --ink:#E7EDF3; --muted:#9AAAB8;
+    --rule:#2A3742; --accent:#7FB3E0; --soft:#1C2731; --btn-ink:#0E141A; --alert:#E08A76; --good:#6FC79B; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0E141A; --card:#161F28; --ink:#E7EDF3; --muted:#9AAAB8;
+  --rule:#2A3742; --accent:#7FB3E0; --soft:#1C2731; --btn-ink:#0E141A; --alert:#E08A76; --good:#6FC79B; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:15px;line-height:1.55;padding-inline:16px;padding-block:32px 56px}
+.wrap{max-width:900px;margin-inline:auto;display:flex;flex-direction:column;gap:16px;min-width:0}
+h1.pg{font-family:"IBM Plex Serif",Georgia,serif;font-size:24px;line-height:1.2;margin:0;text-wrap:balance}
+.sub{color:var(--muted);font-size:14px;margin:0}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+button{font-family:inherit;font-size:13px;font-weight:600;padding:8px 16px;border-radius:6px;border:1px solid var(--accent);background:var(--accent);color:var(--btn-ink);cursor:pointer}
+button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#status{font-size:13px;color:var(--muted)}
+.box{background:var(--card);border:2px solid var(--accent);border-radius:8px;padding:20px 22px;min-width:0;overflow-x:auto}
+.box h1{font-family:"IBM Plex Serif",Georgia,serif;font-size:22px;margin:0 0 4px}
+.box h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;margin:24px 0 8px}
+.box h3{font-size:16px;margin:18px 0 6px}
+.box p{margin:0 0 10px}
+.box ul{margin:4px 0 10px;padding-left:20px}
+.box li{margin:0 0 5px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0 4px}
+th,td{padding:6px 10px;border:1px solid var(--rule);text-align:left;vertical-align:top;width:auto}
+th{background:var(--soft);font-weight:600;font-size:13px}
+td.n,th.n{text-align:right;font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.c,th.c{text-align:center}
+.legend{font-size:13px;color:var(--muted);font-style:italic}
+.fill{color:var(--alert);font-weight:600}
+.check{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:14px 16px;font-size:14px}
+.check h2{font-family:"IBM Plex Serif",Georgia,serif;font-size:17px;margin:0 0 8px}
+.check ul{margin:0;padding-left:20px}
+.check li{margin:0 0 6px}
+.ok{color:var(--good);font-weight:600}
+.foot{font-size:13px;color:var(--muted);border-top:1px solid var(--rule);padding-top:14px;display:flex;flex-direction:column;gap:8px}
+.foot p{margin:0}
+.foot code,.check code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:12px}
+.foot ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+</style>
+</head>
+<body>

@@ -1,0 +1,16 @@
+<script>
+(function(){
+  var alvo = document.getElementById('alvo');
+  var status = document.getElementById('status');
+  document.getElementById('copiar').addEventListener('click', function(){
+    var range = document.createRange();
+    range.selectNode(alvo);
+    var sel = window.getSelection();
+    sel.removeAllRanges(); sel.addRange(range);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    if (ok) { sel.removeAllRanges(); status.textContent = 'Relatório copiado. Cole no ClickUp com Ctrl+V.'; }
+    else { status.textContent = 'Não consegui copiar daqui. O relatório está selecionado, use Ctrl+C.'; }
+  });
+})();
+</script>
