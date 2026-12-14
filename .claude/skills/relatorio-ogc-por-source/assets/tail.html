@@ -1,0 +1,31 @@
+<script>
+  (function () {
+    var status = document.getElementById('status');
+
+    function copiar(alvo, rotulo) {
+      var range = document.createRange();
+      range.selectNode(alvo);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+
+      if (ok) {
+        sel.removeAllRanges();
+        status.textContent = rotulo + ' copiado. Cole no ClickUp com Ctrl+V.';
+      } else {
+        status.textContent = 'Não consegui copiar daqui — o conteúdo já está selecionado, use Ctrl+C.';
+      }
+    }
+
+    document.getElementById('copiar-tudo').addEventListener('click', function () {
+      copiar(document.getElementById('relatorio'), 'Relatório');
+    });
+
+    document.getElementById('copiar-tabela').addEventListener('click', function () {
+      copiar(document.getElementById('painel'), 'Tabela');
+    });
+  })();
+</script>
