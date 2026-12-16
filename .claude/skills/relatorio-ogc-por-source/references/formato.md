@@ -37,6 +37,7 @@ O corpo completo do relatório de 14/12 (sexta, sábado e domingo) está em `ass
 - Em relatório de um dia só, a lista "O que aconteceu" tem uma linha do dia mais, se útil, a janela de sete dias.
 - Variação (±%) de receita, impressões e eCPM é contra o dia imediatamente anterior ao dia da linha. Os dias do período são encadeados (sábado contra sexta, domingo contra sábado, sexta contra quinta).
 - Source verde: use **Atenção** em vez de Ação/Causa.
+- Source 🔴 ou 🟡: **Causa** e **Ação** sempre, as duas, em linhas separadas. Causa começa pelo que foi medido ou documentado (com fonte e data) e só então a hipótese, dizendo o que a sustenta e o que falta para confirmar. Ação é um passo concreto com dono e prazo (ex.: "Ismael: reverter o piso X só se a match rate de quarta não passar de Y; Terry: confirmar o custo da aquisição até a daily"), nunca só "conferir" ou "acompanhar".
 
 ## Estilo
 

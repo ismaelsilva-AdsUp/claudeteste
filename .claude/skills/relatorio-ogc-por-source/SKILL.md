@@ -37,7 +37,11 @@ Detalhe e exemplo completo em [references/formato.md](references/formato.md); o 
 - Linhas de abertura: Site e Dados de, **RPMS do projeto**, **Atingimento ponderado**, comparativo com o fim de semana anterior (quando aplicável) e **Rebid**.
 - Um bloco por source, nesta ordem: meta, wpp, rcs, welcomedrip, pushalert, everinbox (everinbox é source normal, meta $65). Título `🔴 META · meta de RPMS $160`, onde o farol é o do período junto.
 - Dentro do bloco: **O que aconteceu** como lista aninhada com **uma linha por dia** (Sexta 11/12, Sábado 12/12…) mais uma linha "Três dias" (ou "Dia"); cada linha traz farol, RPMS e % da meta, receita e variação, impressões e variação, eCPM e variação, match rate. Na meta, **Por bloco** também em lista, uma linha por bloco (offerwall sem rebid, top_rec, interstitial), com os dias lado a lado.
-- Depois: **Ação** e **Provável causa (hipótese)** para source fora da meta; **Causa (daily de DD/MM)** quando fundamentada em Granola/Slack; **Atenção** para source verde.
+- Depois: **Causa** e **Ação** para source fora da meta; **Atenção** para source verde.
+- **Toda source 🔴 (e 🟡) leva causa e ação no comentário, sem exceção.** Antes de publicar, confira as cinco linhas uma a uma.
+  - **Causa:** o que foi medido ou documentado vem primeiro (dado do GAM/Mesh/Hub, daily, Slack, Pricing), com a fonte e a data. Se só houver hipótese, escreva a melhor hipótese sustentada pelos números, diga o que a sustenta e o que falta para confirmar. Não deixe "não medi" como única frase de causa.
+  - **Ação:** um passo concreto, com dono (quem faz) e prazo (hoje, amanhã, antes da daily), dentro do que o AdOps controla: qual piso ou bloco olhar, qual dado cruzar, quem cobrar e o quê. "Conferir", "acompanhar" ou "vale o diagnóstico" sozinhos não valem. Nunca proponha aplicar mudança de piso por conta própria; proponha o que o Ismael decide.
+  - Diga "não achei ação" só depois de procurar, e escreva onde procurou.
 - **Não colocar:** anunciantes e Top 10, "O que fiz", "Resumo", "(era X)", sessões ou métricas por sessão no texto (só no rodapé), bloco do creditou, e a explicação do farol dentro do bloco copiável (ela vai no rodapé da página).
 - Manter variações percentuais de receita, o parágrafo "Rebid:" e a linha "Atingimento ponderado".
 - Área **[METAS DE ROAS · SQUAD BR 1]** (ver [references/hub-roas.md](references/hub-roas.md)).
