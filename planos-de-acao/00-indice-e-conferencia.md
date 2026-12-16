@@ -1,12 +1,13 @@
 # Planos de ação · Recuperação de RPMS por source · oguiadocredito.com (ADSUP BR1) · 16/12/2026
 
 Dono: Ismael. Revisor: Marcillio. Padrão: "Como fazer um Plano de Ação" (ClickUp, v1 de 16/12).
-Arquivos: rcs.md, wpp.md, pushalert.md, welcomedrip.md, everinbox.md (um por subtask). **Nada foi postado no ClickUp ainda.**
+Arquivos: meta.md, rcs.md, wpp.md, pushalert.md, welcomedrip.md, everinbox.md (um por subtask). Postados nas subtasks do ClickUp em 16/12.
 
 ## Resumo por source (dias fechados; base 08–10/12 contra 14–15/12; 15/12 contra meta)
 
 | Source | RPMS base → agora | 15/12 vs meta | Fator que explica | Ação | Esperado 21–22/12 |
 |---|---|---|---|---|---|
+| Meta | $164,6 → $87,8 (-47%) | $90,4 · 57% de $160 | eCPM -$73 (req/sessão -$28; fill +$24) | parar cortes; um dono só na regra; recompor offerwall de $190 a $250 | ≥ $100 |
 | RCS | $254,1 → $154,6 (-39%) | $167,8 · 73% de $230 | eCPM -$103 (fill +$7) | parar cortes, subir offerwall +10%/degrau, teto $140 | ≥ $190 |
 | Wpp | $92,0 (04/12) → $76,1 (-17%) | $77,8 · 86% de $90 | eCPM -$22 (densidade +$8) | não mexer offerwall; testar top_rec/interstitial | ≥ $80 |
 | Pushalert | $43,1 → $22,6 (-48%) | $20,0 · 40% de $50 | eCPM -$20; densidade -$8; fill +$7 | subir offerwall (MR 63% > meta 55%), teto $125 | ≥ $30 |
@@ -47,4 +48,6 @@ Arquivos: rcs.md, wpp.md, pushalert.md, welcomedrip.md, everinbox.md (um por sub
 6. A causa "mercado vs. corte" é **hipótese (nível 3)**: não separei as duas partes.
 7. Não verifiquei: motivo da queda de sessões do RCS/everinbox/welcomedrip, os 502 do rcs-proxy, mix de segmentos do everinbox e funil por passo do drip (os planos já tratam como ponto em aberto, sem afirmar causa).
 
-8. Os cinco planos foram comentados nas subtasks do ClickUp em 16/12 (sem a seção "Falta checar").
+8. Os cinco planos foram comentados nas subtasks do ClickUp em 16/12 (sem a seção "Falta checar"); o da Meta foi postado depois (mesmo dia), a pedido.
+9. **Meta, conferência:** GAM × Mesh no site oguiadocredito.com batem (≤ $0,20); o Mesh por channel_source soma também chat1.oguiadocredito.com (+$39,56 em 15/12), então filtrei por site. Metas divergem (relatório $160, Hub $173,2). Gasto de Meta Ads veio só do Mesh (agg_facebook_campaign_metrics por domínio). Mesh e GAM divergem em requisições por sessão (-21% × -3%).
+10. Pluxee não voltou na segunda 14/12 nem na terça 15/12 (Meta: 87 impressões/dia contra 1.127): o risco "demanda volta na segunda" dos outros planos não se confirmou.
