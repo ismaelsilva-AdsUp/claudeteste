@@ -11,7 +11,7 @@
 - Densidade: pageviews por sessão foram de 2,36 (10/12) para 1,97 (15/12), **-16%**. É navegação do funil, não preço, e piso não ataca isso.
 - Piso: no offerwall o corte de $215 para $82 (-62%) subiu o MR em 6,9 p.p. (47,2% → 54,1%) mas o eCPM caiu 40%. MR do top_rec ficou igual (70,9%).
 - Rede FDR: -17% a -46% no mesmo período (parte mercado).
-- **Nível de evidência: 3.** A parte de densidade (-16% de pageview/sessão) ainda é descrição, sem causa: ver "Falta checar".
+- **Nível de evidência: 3.** A parte de densidade (-16% de pageview/sessão) ainda é descrição, sem causa identificada.
 
 **O que já foi tentado (Pricing, Ismael Silva):** piso do offerwall /rec/emprestimo-super-sim-3: $215 → $200 → $170 → $140 (11/12) → $110 (12/12) → $90 (14/12) → $82 (15/12), **-62%**. 11–12/12: 13 cortes e 6 aumentos (média -4,8%); 13–16/12: mais 3 cortes (média -7,4%). Fill do source ficou em 43% e eCPM caiu: repetir cortes é repetir o que não funcionou.
 
@@ -39,5 +39,3 @@
 **8. Critério para mudar de rota**
 - Após **2 degraus** (2 dias) sem RPMR líquido ≥ +5%, paro o piso e passo para funil/densidade (hipótese 2) com o Terry.
 - Se o RPMS ficar abaixo de $65 em 22/12, levo ao Marcillio a revisão da meta de $105 (nem na semana boa de 04–11/12 ela foi atingida).
-
-**Falta checar:** composição por passo do drip e por que pageview/sessão caiu (Terry); se CloudWalk comprando menos e mais barato é efeito de piso nosso ou do preço dele.

@@ -39,5 +39,3 @@
 **8. Critério para mudar de rota**
 - Após **3 degraus** sem RPMR líquido ≥ +5%, deixo o piso e passo para (a) comprador: AdWords small businesses (-$84/dia), Enova e Pluxee no everinbox; (b) segmento/volume do disparo com o time de retenção.
 - Se RPMS < $50 em 22/12, levo ao Marcillio a revisão da meta ($65 no relatório, $73,7 no Hub) para o resto do mês.
-
-**Falta checar:** mix de segmentos do disparo (sessões -52%); se a diferença entre meta do Hub ($73,7) e do relatório ($65) é de definição.

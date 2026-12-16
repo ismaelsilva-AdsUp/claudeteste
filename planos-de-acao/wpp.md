@@ -41,5 +41,3 @@
 **8. Critério para mudar de rota**
 - Após **2 degraus** sem RPMR ≥ +3%, paro de mexer no piso do wpp e passo o esforço para volume e horário do disparo (com o Terry), porque o gap de $76 para $90 é principalmente mercado e escala.
 - Se o disparo não voltar a ter pico (horas > 800 sessões únicas) por 2 dias seguidos, escalo ao Terry e tiro o wpp do farol até normalizar.
-
-**Falta checar:** origem exata da retomada do disparo em 14/12 (Terry); comprador por comprador no wpp com base de disparo (04/12 como referência).

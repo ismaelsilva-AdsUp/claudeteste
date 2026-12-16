@@ -40,5 +40,3 @@
 **8. Critério para mudar de rota**
 - Após **3 degraus** sem RPMR líquido ≥ +5%, piso deixa de ser a hipótese. Passo para (a) densidade (rebid/pageview por sessão, com Terry e Conteúdo) e (b) comprador: Banco Intermedium eCPM $110 → $50 e AdWords small businesses no pushalert.
 - Se em 22/12 o RPMS estiver abaixo de $25, trocar a meta do mês para uma meta intermediária proposta ao Marcillio, em vez de continuar ajustando piso.
-
-**Falta checar:** por que o pushalert tem 1,26 pageview/sessão (fluxo do push); quanto do -47% é mercado e quanto é meu corte (só um teste com controle responde).

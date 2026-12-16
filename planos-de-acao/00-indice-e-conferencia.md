@@ -45,4 +45,6 @@ Arquivos: rcs.md, wpp.md, pushalert.md, welcomedrip.md, everinbox.md (um por sub
 4. **A ação original da task muda.** A descrição diz "reduzir as regras de preço". O dado não sustenta mais cortes; os planos propõem congelar cortes e recompor em degraus com controle. Isso contradiz o que está escrito na task e vale você concordar antes de postar.
 5. **Dia 16/12 parcial** ficou de fora das médias. O histórico de Pricing aparece a partir de 10/12 14h19, então os cortes da manhã de 10/12 não estão nas contagens.
 6. A causa "mercado vs. corte" é **hipótese (nível 3)**: não separei as duas partes.
-7. Não verifiquei: motivo da queda de sessões do RCS/everinbox/welcomedrip, os 502 do rcs-proxy, mix de segmentos do everinbox e funil por passo do drip (ficaram em "Falta checar" de cada plano).
+7. Não verifiquei: motivo da queda de sessões do RCS/everinbox/welcomedrip, os 502 do rcs-proxy, mix de segmentos do everinbox e funil por passo do drip (os planos já tratam como ponto em aberto, sem afirmar causa).
+
+8. Os cinco planos foram comentados nas subtasks do ClickUp em 16/12 (sem a seção "Falta checar").

@@ -41,5 +41,3 @@
 **8. Critério para mudar de rota**
 - Depois de **3 degraus** sem RPMR líquido ≥ +5%, paro de mexer no piso e troco a hipótese para nível de comprador: abrir AdWords small businesses, Enova e Pluxee por bloco (Mesh, gam_report_advertisers) e, se estiverem fora do leilão, levar ao Marcillio/Terry como demanda da rede, não como piso.
 - Se RPMS ficar abaixo de $170 em 22/12, não repito a hipótese de piso em 23/12.
-
-**Falta checar:** ligação entre os 502 do rcs-proxy e a queda de sessões (Terry); se Pluxee/Enova voltaram na segunda.
