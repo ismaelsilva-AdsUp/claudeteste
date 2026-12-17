@@ -17,7 +17,7 @@ relatorio-ogc-por-source/
     build.py                    monta o HTML final (CSS + corpo + script do botão)
   assets/
     head.html  tail.html        CSS e script do botão "Copiar relatório"
-    body-modelo-14-12.html      corpo do relatório de 14/12, para copiar
+    body-modelo-17-12.html      corpo do relatório enxuto de 17/12, para copiar
   data/
     historico.json              dados diários de 04/12 a 13/12
 ```

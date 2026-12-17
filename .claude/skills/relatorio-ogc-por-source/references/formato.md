@@ -1,43 +1,36 @@
 # Estrutura do bloco copiável (`#relatorio`)
 
-O corpo completo do relatório de 14/12 (sexta, sábado e domingo) está em `assets/body-modelo-14-12.html`. Copie esse arquivo, troque datas, números e textos, e mantenha as classes (`titulo-report`, `cc`, `relatorio`) e os ids (`relatorio`, `copiar-tudo`, `copiar-tabela`, `status`).
+O corpo do relatório aprovado de 17/12 (dados de quarta 16/12) está em `assets/body-modelo-17-12.html`. Copie esse arquivo, troque datas, números e textos, e mantenha as classes (`titulo-report`, `cc`, `relatorio`) e os ids (`relatorio`, `copiar-tudo`, `copiar-tabela`, `status`). É o formato enxuto: o Ismael cortou do bloco copiável o que não está listado abaixo.
 
-## Ordem
+## Ordem dentro de `#relatorio`
 
-1. `titulo-report`: título com emoji geral. 🔴 se o ponderado do período for <80%, 🟡 entre 80 e 99,9%, 🟢 ≥100%.
-2. Site / Dados de / metas de RPMS.
-3. **RPMS do projeto** (por dia, mais o período; quantos dias acima de $120 na janela recente, depois de conferir na série).
-4. **Atingimento ponderado das seis sources com meta** (por dia: real × esperado e quanto abaixo; período; sete dias).
-5. Comparativo de fim de semana contra o fim de semana anterior (receita do site, por source, eCPM do site, sites irmãos), só quando o relatório cobre sábado e domingo.
-6. **Rebid** (receita, % da receita da meta, variação, requisições, RPMS sem rebid, descida das faixas).
-7. Blocos por source: meta, wpp, rcs, welcomedrip, pushalert, everinbox.
-8. `[METAS DE ROAS · SQUAD BR 1]`.
-9. **Ressalvas**, depois `<p class="cc">cc: @Jader Peterson @Terry Damasio @Marcillio - AdOps Pleno InCred</p>`.
+1. `titulo-report`: título com emoji geral. 🔴 se o ponderado do dia for <80%, 🟡 entre 80 e 99,9%, 🟢 ≥100%. O ponderado é calculado, mas só aparece no rodapé.
+2. Uma linha: Site e Dados de.
+3. Blocos por source: meta, wpp, rcs, welcomedrip, pushalert, everinbox.
+4. `[METAS DE ROAS · SQUAD BR 1]`: título com farol do global do dia, linha Dados de, uma linha por canal, e Causa e Ação da aquisição.
+5. `<p class="cc">cc: @Jader Peterson @Terry Damasio @Marcillio - AdOps Pleno InCred</p>`.
+
+Fora do bloco copiável, no rodapé da página: farol, origem dos números, RPMS do projeto, ponderado, comparativo do site, rebid, ROAS necessário, nota das metas, ressalvas, sessões e conferência.
 
 ## Bloco de source
 
 ```
-<p><strong>🔴 META · meta de RPMS $160</strong></p>
+<p><strong>🔴 WPP · meta de RPMS $90</strong></p>
 <ul>
   <li><strong>O que aconteceu:</strong>
     <ul>
-      <li><strong>Sexta 11/12:</strong> 🟡 RPMS $139,26 (87% da meta) · receita $1.666,28 (-31%) · 20.339 impressões (-19%) · eCPM $81,93 (-15%) · match rate 32,68%</li>
-      <li><strong>Sábado 12/12:</strong> … </li>
-      <li><strong>Domingo 13/12:</strong> … </li>
-      <li><strong>Três dias:</strong> RPMS …, receita … (x% do site), $… abaixo da meta; em sete dias, …</li>
+      <li><strong>Quarta 16/12:</strong> 🔴 RPMS $69,96 (78% da meta; 86% na terça) · receita $401,99 (+5%) · 10.110 impressões (+4%) · eCPM $39,76 (+1%) · match rate 60,54% (66,87% na terça) · sessões 5.746 (+16%)</li>
     </ul>
   </li>
-  <li><strong>Por bloco:</strong> (só na meta) lista, uma linha por bloco, dias lado a lado</li>
-  <li><strong>Ação:</strong> …</li>
-  <li><strong>Causa (daily de DD/MM):</strong> … | <strong>Provável causa (hipótese):</strong> …</li>
+  <li><strong>Causa:</strong> 2 a 4 frases curtas, o medido primeiro, "Hipótese:" com o que falta, "leitura minha" no que é dedução.</li>
+  <li><strong>Ação:</strong> Dono, prazo: o que fazer. Um ou dois passos.</li>
 </ul>
 ```
 
-- O farol do título é o do período junto (três dias); o farol de cada linha é o do dia.
-- Em relatório de um dia só, a lista "O que aconteceu" tem uma linha do dia mais, se útil, a janela de sete dias.
-- Variação (±%) de receita, impressões e eCPM é contra o dia imediatamente anterior ao dia da linha. Os dias do período são encadeados (sábado contra sexta, domingo contra sábado, sexta contra quinta).
-- Source verde: use **Atenção** em vez de Ação/Causa.
-- Source 🔴 ou 🟡: **Causa** e **Ação** sempre, as duas, em linhas separadas. Causa começa pelo que foi medido ou documentado (com fonte e data) e só então a hipótese, dizendo o que a sustenta e o que falta para confirmar. Ação é um passo concreto com dono e prazo (ex.: "Ismael: reverter o piso X só se a match rate de quarta não passar de Y; Terry: confirmar o custo da aquisição até a daily"), nunca só "conferir" ou "acompanhar".
+- Só a **meta** leva, dentro de "O que aconteceu", mais duas linhas: "Contra a quarta anterior (09/12):" (receita, eCPM, quanto do site, quanto abaixo da meta) e "Sete dias (10 a 16/12):" (RPMS e % da meta). Sem "Por bloco".
+- A variação (±%) de receita, impressões, eCPM e sessões é contra o dia imediatamente anterior. Em relatório de vários dias (segunda), uma linha por dia, encadeadas.
+- Source verde: **Atenção** em vez de Causa e Ação.
+- Source 🔴 ou 🟡: **Causa** e **Ação** sempre, as duas, em linhas separadas e resumidas. Exemplo de ação boa: "Ismael, na daily (09:30): pedir ao Gabriel e-mails enviados e destinatários por disparo em 09, 15 e 16/12." Nunca só "conferir" ou "acompanhar".
 
 ## Estilo
 
@@ -48,6 +41,7 @@ O corpo completo do relatório de 14/12 (sexta, sábado e domingo) está em `ass
 
 ## Rodapé da página (fora do `#relatorio`)
 
+- **Fora do bloco copiável** e **Ressalvas:** o que o Ismael cortou do relatório mas ainda ajuda a auditar (projeto, ponderado, rebid, ROAS necessário, nota das metas, diferenças Hub × GAM, o que não foi verificado).
 - **Como ler o farol:** régua, que o farol do título é o do período, e que na área de ROAS o farol de cada linha é o do acumulado do mês.
 - **De onde vêm os números:** fontes, método de sessões, janelas, o que é conta própria.
 - **Conferência:** diferença GAM × Mesh, cobertura das seis sources, e o que mudaria de farol pelo método de sessões únicas (use o `calc.py`, linha "unicas").

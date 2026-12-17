@@ -31,26 +31,25 @@ Quando ele pedir "o relatório de hoje", é o dia anterior fechado. Nunca use o 
 
 ## Formato do relatório (regras fixas)
 
-Detalhe e exemplo completo em [references/formato.md](references/formato.md); o corpo do último relatório está em `assets/body-modelo-14-12.html` e é o modelo a copiar.
+Detalhe e exemplo completo em [references/formato.md](references/formato.md); o corpo do último relatório aprovado pelo Ismael está em `assets/body-modelo-17-12.html` e é o modelo a copiar. **Este é o formato enxuto que ele quer; não acrescente de volta o que ele cortou.**
 
-- Título: `[MONETIZAÇÃO · POR SOURCE] · [ADSUP BR1] · [DD/MM] 🔴/🟡/🟢`.
-- Linhas de abertura: Site e Dados de, **RPMS do projeto**, **Atingimento ponderado**, comparativo com o fim de semana anterior (quando aplicável) e **Rebid**.
-- Um bloco por source, nesta ordem: meta, wpp, rcs, welcomedrip, pushalert, everinbox (everinbox é source normal, meta $65). Título `🔴 META · meta de RPMS $160`, onde o farol é o do período junto.
-- Dentro do bloco: **O que aconteceu** como lista aninhada com **uma linha por dia** (Sexta 11/12, Sábado 12/12…) mais uma linha "Três dias" (ou "Dia"); cada linha traz farol, RPMS e % da meta, receita e variação, impressões e variação, eCPM e variação, match rate. Na meta, **Por bloco** também em lista, uma linha por bloco (offerwall sem rebid, top_rec, interstitial), com os dias lado a lado.
-- Depois: **Causa** e **Ação** para source fora da meta; **Atenção** para source verde.
-- **Toda source 🔴 (e 🟡) leva causa e ação no comentário, sem exceção.** Antes de publicar, confira as cinco linhas uma a uma.
-  - **Causa:** o que foi medido ou documentado vem primeiro (dado do GAM/Mesh/Hub, daily, Slack, Pricing), com a fonte e a data. Se só houver hipótese, escreva a melhor hipótese sustentada pelos números, diga o que a sustenta e o que falta para confirmar. Não deixe "não medi" como única frase de causa.
-  - **Ação:** um passo concreto, com dono (quem faz) e prazo (hoje, amanhã, antes da daily), dentro do que o AdOps controla: qual piso ou bloco olhar, qual dado cruzar, quem cobrar e o quê. "Conferir", "acompanhar" ou "vale o diagnóstico" sozinhos não valem. Nunca proponha aplicar mudança de piso por conta própria; proponha o que o Ismael decide.
+- Título: `[MONETIZAÇÃO · POR SOURCE] · [ADSUP BR1] · [DD/MM] 🔴/🟡/🟢`, depois só a linha **Site** e **Dados de** (sem a lista de metas, sem RPMS do projeto, sem atingimento ponderado, sem comparativo de fim de semana ou de quarta anterior, sem parágrafo de Rebid dentro do bloco copiável).
+- Um bloco por source, nesta ordem: meta, wpp, rcs, welcomedrip, pushalert, everinbox (everinbox é source normal, meta $65). Título `🔴 META · meta de RPMS $160`.
+- Dentro do bloco, três itens, nesta ordem:
+  - **O que aconteceu:** lista aninhada. Em todas as sources, a linha do dia (farol, RPMS e % da meta, receita e variação, impressões e variação, eCPM e variação, match rate com o dia anterior entre parênteses, sessões e variação). **Só a meta** leva também "Contra a mesma semana anterior" (receita e eCPM, quanto da receita do site e quanto abaixo da meta de RPMS) e "Sete dias" (RPMS e % da meta). Sem "Por bloco".
+  - **Causa** e **Ação**, resumidas (regras abaixo).
+- **Toda source 🔴 (e 🟡) leva Causa e Ação, em linhas separadas, sem exceção.** Source 🟢 leva **Atenção**. Antes de publicar, confira as seis linhas uma a uma.
+  - **Causa (cerca de 300 a 430 caracteres, 2 a 4 frases curtas):** o que foi medido ou documentado vem primeiro (GAM, Mesh, Hub, daily, Slack, Pricing), só com o número que explica. Se só houver hipótese, escreva "Hipótese:" e diga em poucas palavras o que falta para confirmar. Leitura própria vai marcada como "leitura minha". Sem narrar a thread do Slack, sem listar todas as trocas de piso, sem repetir o que a linha do dia já mostra.
+  - **Ação (cerca de 150 a 290 caracteres, 1 ou 2 passos):** dono, prazo (hoje, antes do disparo, na daily 09:30, até amanhã) e o que fazer: qual dado cruzar, quem cobrar e o quê, o que decidir. "Conferir", "acompanhar" ou "vale o diagnóstico" sozinhos não valem. Nunca proponha aplicar mudança de piso por conta própria; proponha o que o Ismael decide. Não escreva "não aplico nenhuma mudança".
   - Diga "não achei ação" só depois de procurar, e escreva onde procurou.
-- **Não colocar:** anunciantes e Top 10, "O que fiz", "Resumo", "(era X)", sessões ou métricas por sessão no texto (só no rodapé), bloco do creditou, e a explicação do farol dentro do bloco copiável (ela vai no rodapé da página).
-- Manter variações percentuais de receita, o parágrafo "Rebid:" e a linha "Atingimento ponderado".
-- Área **[METAS DE ROAS · SQUAD BR 1]** (ver [references/hub-roas.md](references/hub-roas.md)).
-- **Ressalvas** curtas e específicas, e a linha final `cc: @Jader Peterson @Terry Damasio @Marcillio - AdOps Pleno InCred`.
-- Rodapé da página: "Como ler o farol", "De onde vêm os números", "Conferência" (com o que mudaria de farol pelo método de sessões únicas).
+- **Não colocar no bloco copiável:** anunciantes e Top 10, "O que fiz", "Resumo", "(era X)", métricas por sessão além das sessões da linha do dia, bloco do creditou, explicação do farol, **Ressalvas**, "Por bloco", "Outros" da área de ROAS, "Nota sobre as metas", "Leitura" e o ROAS necessário. Tudo isso que for útil vai no **rodapé da página** (parágrafos "Fora do bloco copiável" e "Ressalvas").
+- Área **[METAS DE ROAS · SQUAD BR 1]** (ver [references/hub-roas.md](references/hub-roas.md)): título com farol do global do dia, linha **Dados de**, uma linha por canal (Global, Aquisição, Email, Push, WhatsApp, RCS) e, só para a aquisição quando estiver fora da meta, **Causa (aquisição)** e **Ação (aquisição)** no mesmo tamanho resumido. Os cálculos do ROAS necessário seguem no rodapé.
+- Linha final `cc: @Jader Peterson @Terry Damasio @Marcillio - AdOps Pleno InCred`.
+- Rodapé da página: "Como ler o farol", "De onde vêm os números", "Fora do bloco copiável", "Ressalvas", "Sessões" e "Conferência" (com o que mudaria de farol pelo método de sessões únicas).
 
 ## Montar e publicar
 
-1. Escreva o corpo em `body-DDMM.html`, copiando a estrutura de `assets/body-modelo-14-12.html` (div `.wrap`, header, `.panel` com `#relatorio`, `#status`, footer). Mantenha `#copiar-tudo` e o `#copiar-tabela` oculto, porque o script do botão depende deles.
+1. Escreva o corpo em `body-DDMM.html`, copiando a estrutura de `assets/body-modelo-17-12.html` (div `.wrap`, header, `.panel` com `#relatorio`, `#status`, footer). Mantenha `#copiar-tudo` e o `#copiar-tabela` oculto, porque o script do botão depende deles.
 2. `python -I scripts/build.py body-DDMM.html painel-ogc-DDMM.html "OGC DD/MM por Source"` junta `assets/head.html` (CSS) + corpo + `assets/tail.html` (script do botão) e grava um arquivo que começa com `<!DOCTYPE html>`.
 3. Antes do primeiro publish da sessão, leia o guia de artefatos (`guide`, tópico `pages`). Publique com `publish_files` (`as: "index.html"`, ícone `chart`, título "OGC DD/MM por Source"). Cada relatório é um artefato novo, com link novo. Nunca peça para alterar compartilhamento; artefatos nascem privados.
 4. Responda com o link, um resumo curto do que fechou e as ressalvas (o que é dedução sua e o que não foi verificado).
